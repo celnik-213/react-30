@@ -1,0 +1,7 @@
+Rozdział 30
+
+Zadanie 1 — Teoria 
+
+Wyjaśnij, jaka jest rola pliku page.tsx w strukturze folderów Next.js. Jak nazwa folderu wpływa na URL? 
+
+Plik page.tsx pełni rolę entry pointu, czyli głównego punktu wejścia dla danej strony. W Next.js nazwa folderu, w którym znajduje się plik page.tsx, staje się jednocześnie adresem URL w przeglądarce.
